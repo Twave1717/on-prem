@@ -32,7 +32,7 @@ def load_schema(path: Path) -> Dict:
         sys.exit(f"스키마 JSON 파싱 실패: {path} ({exc})")
 
 
-def build_payload(model: str, prompt: str, system_prompt: str, schema: Dict, keep_alive: str, temperature: float) -> Dict[str, Any]:
+def build_payload(model: str, prompt: str, system_prompt: str, schema: Dict, keep_alive: Any, temperature: float) -> Dict[str, Any]:
     return {
         "model": model,
         "messages": [
@@ -99,7 +99,7 @@ def main() -> None:
     parser.add_argument("--prompt", default="독도의 기후와 추천 관광코스를 JSON으로 요약해줘.", help="유저 프롬프트")
     parser.add_argument("--system-prompt", default="prompts/system_structured.txt", help="시스템 프롬프트 파일 경로")
     parser.add_argument("--schema", default="schemas/trip_plan.schema.json", help="JSON 스키마 경로")
-    parser.add_argument("--keep-alive", default="10m", help="keep_alive 값")
+    parser.add_argument("--keep-alive", default="infinite", help="keep_alive 값")
     parser.add_argument("--temperature", type=float, default=0.0, help="샘플링 온도")
     parser.add_argument("--timeout", type=int, default=120, help="요청 타임아웃(초)")
     parser.add_argument("--clients", type=int, default=30, help="동시 요청 개수")
@@ -107,12 +107,18 @@ def main() -> None:
 
     system_prompt = load_text(Path(args.system_prompt))
     schema = load_schema(Path(args.schema))
+    keep_alive_value = args.keep_alive
+    if isinstance(keep_alive_value, str) and keep_alive_value.lower() in {"infinite", "inf", "-1"}:
+        serialized_keep_alive: Any = -1
+    else:
+        serialized_keep_alive = keep_alive_value
+
     payload = build_payload(
         model=args.model,
         prompt=args.prompt,
         system_prompt=system_prompt,
         schema=schema,
-        keep_alive=args.keep_alive,
+        keep_alive=serialized_keep_alive,
         temperature=args.temperature,
     )
 
@@ -125,7 +131,7 @@ def main() -> None:
         "prompt": args.prompt,
         "system_prompt_path": str(Path(args.system_prompt)),
         "schema_path": str(Path(args.schema)),
-        "keep_alive": args.keep_alive,
+        "keep_alive": keep_alive_value,
         "temperature": args.temperature,
         "timeout": args.timeout,
         "clients": args.clients,

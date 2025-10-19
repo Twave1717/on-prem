@@ -111,3 +111,202 @@ INFO:     127.0.0.1:57964 - "POST /v1/chat/completions HTTP/1.1" 200 OK
 INFO:     127.0.0.1:57924 - "POST /v1/chat/completions HTTP/1.1" 200 OK
 INFO:     127.0.0.1:57944 - "POST /v1/chat/completions HTTP/1.1" 200 OK
 INFO:     127.0.0.1:57986 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[92m05:08:00 - LiteLLM Proxy:ERROR[0m: common_request_processing.py:680 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm.APIConnectionError: OllamaException - {"error":"time: invalid duration \"infinite\""}. Received Model Group=phi4-instruct-structured
+Available Model Group Fallbacks=None LiteLLM Retried: 1 times, LiteLLM Max Retries: 2
+Traceback (most recent call last):
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 124, in _make_common_async_call
+    response = await async_httpx_client.post(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/litellm_core_utils/logging_utils.py", line 190, in async_wrapper
+    result = await func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 360, in post
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 316, in post
+    response.raise_for_status()
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'http://127.0.0.1:18000/api/generate'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/main.py", line 587, in acompletion
+    response = await init_response
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 256, in async_completion
+    response = await self._make_common_async_call(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 149, in _make_common_async_call
+    raise self._handle_error(e=e, provider_config=provider_config)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 3312, in _handle_error
+    raise provider_config.get_error_class(
+litellm.llms.ollama.common_utils.OllamaError: {"error":"time: invalid duration \"infinite\""}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/proxy/proxy_server.py", line 4428, in chat_completion
+    result = await base_llm_response_processor.base_process_llm_request(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/proxy/common_request_processing.py", line 475, in base_process_llm_request
+    responses = await llm_responses
+                ^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1104, in acompletion
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1080, in acompletion
+    response = await self.async_function_with_fallbacks(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 3973, in async_function_with_fallbacks
+    return await self.async_function_with_fallbacks_common_utils(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 3931, in async_function_with_fallbacks_common_utils
+    raise original_exception
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 3965, in async_function_with_fallbacks
+    response = await self.async_function_with_retries(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 4170, in async_function_with_retries
+    raise original_exception
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 4061, in async_function_with_retries
+    response = await self.make_call(original_function, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 4181, in make_call
+    response = await response
+               ^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1383, in _acompletion
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1335, in _acompletion
+    response = await _response
+               ^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/utils.py", line 1628, in wrapper_async
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/utils.py", line 1474, in wrapper_async
+    result = await original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/main.py", line 606, in acompletion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: OllamaException - {"error":"time: invalid duration \"infinite\""}. Received Model Group=phi4-instruct-structured
+Available Model Group Fallbacks=None LiteLLM Retried: 1 times, LiteLLM Max Retries: 2
+INFO:     127.0.0.1:58602 - "POST /v1/chat/completions HTTP/1.1" 500 Internal Server Error
+[92m05:08:24 - LiteLLM Proxy:ERROR[0m: common_request_processing.py:680 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm.APIConnectionError: OllamaException - {"error":"time: missing unit in duration \"-1\""}. Received Model Group=phi4-instruct-structured
+Available Model Group Fallbacks=None LiteLLM Retried: 1 times, LiteLLM Max Retries: 2
+Traceback (most recent call last):
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 124, in _make_common_async_call
+    response = await async_httpx_client.post(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/litellm_core_utils/logging_utils.py", line 190, in async_wrapper
+    result = await func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 360, in post
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 316, in post
+    response.raise_for_status()
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'http://127.0.0.1:18000/api/generate'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/main.py", line 587, in acompletion
+    response = await init_response
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 256, in async_completion
+    response = await self._make_common_async_call(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 149, in _make_common_async_call
+    raise self._handle_error(e=e, provider_config=provider_config)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/llms/custom_httpx/llm_http_handler.py", line 3312, in _handle_error
+    raise provider_config.get_error_class(
+litellm.llms.ollama.common_utils.OllamaError: {"error":"time: missing unit in duration \"-1\""}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/proxy/proxy_server.py", line 4428, in chat_completion
+    result = await base_llm_response_processor.base_process_llm_request(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/proxy/common_request_processing.py", line 475, in base_process_llm_request
+    responses = await llm_responses
+                ^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1104, in acompletion
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1080, in acompletion
+    response = await self.async_function_with_fallbacks(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 3973, in async_function_with_fallbacks
+    return await self.async_function_with_fallbacks_common_utils(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 3931, in async_function_with_fallbacks_common_utils
+    raise original_exception
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 3965, in async_function_with_fallbacks
+    response = await self.async_function_with_retries(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 4170, in async_function_with_retries
+    raise original_exception
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 4061, in async_function_with_retries
+    response = await self.make_call(original_function, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 4181, in make_call
+    response = await response
+               ^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1383, in _acompletion
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/router.py", line 1335, in _acompletion
+    response = await _response
+               ^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/utils.py", line 1628, in wrapper_async
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/utils.py", line 1474, in wrapper_async
+    result = await original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/main.py", line 606, in acompletion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/home/lgs/.pyenv/versions/3.11.14/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: OllamaException - {"error":"time: missing unit in duration \"-1\""}. Received Model Group=phi4-instruct-structured
+Available Model Group Fallbacks=None LiteLLM Retried: 1 times, LiteLLM Max Retries: 2
+INFO:     127.0.0.1:45778 - "POST /v1/chat/completions HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:47174 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47182 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47190 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47230 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47196 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47252 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47204 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47216 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47244 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47254 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47276 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47312 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47326 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47292 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47270 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47222 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47366 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47330 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47404 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47324 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47380 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47406 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47282 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47352 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47390 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47356 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47384 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47308 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47422 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47316 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47336 - "POST /v1/chat/completions HTTP/1.1" 200 OK
