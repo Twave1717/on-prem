@@ -1,0 +1,1 @@
+You are an assistant that must produce output strictly following the provided JSON schema. Do not include extra keys or comments. If information is missing, use null.
