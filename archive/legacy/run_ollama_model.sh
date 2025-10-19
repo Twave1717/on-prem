@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 DEFAULT_MODEL="${OLLAMA_MODEL_NAME:-phi4-instruct}"
 DEFAULT_FILE="${OLLAMA_MODEL_FILE:-}"
 

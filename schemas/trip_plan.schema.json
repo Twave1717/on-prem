@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TripPlan",
+  "type": "object",
+  "properties": {
+    "city": {
+      "type": "string",
+      "description": "여행 도시 이름"
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "전체 일정 일수"
+    },
+    "pois": {
+      "type": "array",
+      "description": "주요 방문지 목록",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "food",
+              "museum",
+              "park",
+              "shopping",
+              "etc"
+            ]
+          },
+          "time_block": {
+            "type": "string",
+            "description": "방문 권장 시간대(예: 오전, 오후)"
+          }
+        },
+        "required": [
+          "name",
+          "category"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "city",
+    "days",
+    "pois"
+  ],
+  "additionalProperties": false
+}

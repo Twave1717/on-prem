@@ -18,7 +18,7 @@ from typing import Any, Dict
 import requests
 
 
-REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 DEFAULT_MODEL = "phi4-instruct"
 DEFAULT_HOST = "http://localhost:11434"
 

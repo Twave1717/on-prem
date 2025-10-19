@@ -1,0 +1,39 @@
+{
+  "created_at": "2025-10-19T19:55:10Z",
+  "models": {
+    "phi4-instruct": 2
+  },
+  "gpus": [
+    "0"
+  ],
+  "settings": {
+    "base_port": 18000,
+    "num_parallel": 1,
+    "max_queue": 128,
+    "keep_alive": "infinite"
+  },
+  "instances": [
+    {
+      "model": "phi4-instruct",
+      "slug": "phi4-instruct",
+      "replica": 1,
+      "port": 18000,
+      "host": "127.0.0.1",
+      "gpu": "0",
+      "managed": true,
+      "pid_file": "/home/lgs/KiostKY/Dokdo_main/on-prem/run/phi4-instruct_r1.pid",
+      "log_file": "/home/lgs/KiostKY/Dokdo_main/on-prem/run/phi4-instruct_r1.log"
+    },
+    {
+      "model": "phi4-instruct",
+      "slug": "phi4-instruct",
+      "replica": 2,
+      "port": 18001,
+      "host": "127.0.0.1",
+      "gpu": "0",
+      "managed": true,
+      "pid_file": "/home/lgs/KiostKY/Dokdo_main/on-prem/run/phi4-instruct_r2.pid",
+      "log_file": "/home/lgs/KiostKY/Dokdo_main/on-prem/run/phi4-instruct_r2.log"
+    }
+  ]
+}

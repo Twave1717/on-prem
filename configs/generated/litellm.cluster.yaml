@@ -1,0 +1,22 @@
+# 자동 생성 파일 - scripts/cluster/render_litellm_config.py
+model_list:
+  - model_name: phi4-instruct-structured
+    litellm_params:
+      model: ollama/phi4-instruct
+      api_base: http://127.0.0.1:18000
+      timeout: 120
+    routing:
+      strategies:
+        - name: simple-shuffle
+      deployments:
+        - model: ollama/phi4-instruct
+          api_base: http://127.0.0.1:18000
+        - model: ollama/phi4-instruct
+          api_base: http://127.0.0.1:18001
+
+router_settings:
+  timeout: 120
+  retry_policy:
+    max_retries: 2
+    backoff: exponential
+  cooldown_time: 5

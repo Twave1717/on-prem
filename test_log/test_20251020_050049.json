@@ -1,0 +1,952 @@
+{
+  "created_at": "2025-10-19T20:00:09.233697+00:00",
+  "endpoint": "http://localhost:4000",
+  "model": "phi4-instruct-structured",
+  "prompt": "독도의 기후와 추천 관광코스를 JSON으로 요약해줘.",
+  "system_prompt_path": "prompts/system_structured.txt",
+  "schema_path": "schemas/trip_plan.schema.json",
+  "keep_alive": "10m",
+  "temperature": 0.0,
+  "timeout": 120,
+  "clients": 30,
+  "requests": [
+    {
+      "request_index": 0,
+      "start_time": "2025-10-19T20:00:09.233724+00:00",
+      "status": 200,
+      "latency_seconds": 1.4493420622311532,
+      "response": {
+        "id": "chatcmpl-69088c29-e5b9-45ee-be74-c9e2746e31c6",
+        "created": 1760904010,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "single",
+      "completion_order": 1
+    },
+    {
+      "request_index": 1,
+      "start_time": "2025-10-19T20:00:10.683548+00:00",
+      "status": 200,
+      "latency_seconds": 1.4949834696017206,
+      "response": {
+        "id": "chatcmpl-35662bd0-9dec-4e20-a934-430c36cfb867",
+        "created": 1760904012,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 2
+    },
+    {
+      "request_index": 5,
+      "start_time": "2025-10-19T20:00:10.696909+00:00",
+      "status": 200,
+      "latency_seconds": 2.7359414999373257,
+      "response": {
+        "id": "chatcmpl-f6e00acf-f87b-4bda-905f-9e7596372a1b",
+        "created": 1760904013,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 3
+    },
+    {
+      "request_index": 4,
+      "start_time": "2025-10-19T20:00:10.690715+00:00",
+      "status": 200,
+      "latency_seconds": 4.005953750107437,
+      "response": {
+        "id": "chatcmpl-14db8c82-55b7-4665-a249-2a4104804dc1",
+        "created": 1760904014,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 4
+    },
+    {
+      "request_index": 3,
+      "start_time": "2025-10-19T20:00:10.684732+00:00",
+      "status": 200,
+      "latency_seconds": 5.279144720174372,
+      "response": {
+        "id": "chatcmpl-0c5b3e18-effa-4fa9-8435-de4594c83682",
+        "created": 1760904015,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 5
+    },
+    {
+      "request_index": 7,
+      "start_time": "2025-10-19T20:00:10.704134+00:00",
+      "status": 200,
+      "latency_seconds": 6.530955212190747,
+      "response": {
+        "id": "chatcmpl-0fcf148f-96a2-4208-9172-51340af31cc5",
+        "created": 1760904017,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 6
+    },
+    {
+      "request_index": 2,
+      "start_time": "2025-10-19T20:00:10.684095+00:00",
+      "status": 200,
+      "latency_seconds": 7.808856823947281,
+      "response": {
+        "id": "chatcmpl-94da38ca-cf24-4a7e-b14e-67a882910b10",
+        "created": 1760904018,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 7
+    },
+    {
+      "request_index": 6,
+      "start_time": "2025-10-19T20:00:10.700228+00:00",
+      "status": 200,
+      "latency_seconds": 9.089433745946735,
+      "response": {
+        "id": "chatcmpl-dafee972-efe3-45a7-8a29-15505c25417b",
+        "created": 1760904019,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 8
+    },
+    {
+      "request_index": 10,
+      "start_time": "2025-10-19T20:00:10.711541+00:00",
+      "status": 200,
+      "latency_seconds": 10.344242634251714,
+      "response": {
+        "id": "chatcmpl-8245d037-77e0-4229-978c-d88625175cb9",
+        "created": 1760904021,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 9
+    },
+    {
+      "request_index": 11,
+      "start_time": "2025-10-19T20:00:10.714859+00:00",
+      "status": 200,
+      "latency_seconds": 11.618448615074158,
+      "response": {
+        "id": "chatcmpl-8ccae776-55cf-43f9-9b3d-094120d59a2b",
+        "created": 1760904022,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 10
+    },
+    {
+      "request_index": 13,
+      "start_time": "2025-10-19T20:00:10.722067+00:00",
+      "status": 200,
+      "latency_seconds": 12.880656803958118,
+      "response": {
+        "id": "chatcmpl-721c720f-514e-42b7-acdb-ec41ed887c4f",
+        "created": 1760904023,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 11
+    },
+    {
+      "request_index": 9,
+      "start_time": "2025-10-19T20:00:10.710805+00:00",
+      "status": 200,
+      "latency_seconds": 14.157340271864086,
+      "response": {
+        "id": "chatcmpl-34459e3d-170a-44a1-8a05-157adf9603b0",
+        "created": 1760904024,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 12
+    },
+    {
+      "request_index": 18,
+      "start_time": "2025-10-19T20:00:10.741318+00:00",
+      "status": 200,
+      "latency_seconds": 15.398517076857388,
+      "response": {
+        "id": "chatcmpl-1c87c8a1-0edb-457d-b484-0efd5f87bc8c",
+        "created": 1760904026,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 13
+    },
+    {
+      "request_index": 8,
+      "start_time": "2025-10-19T20:00:10.704792+00:00",
+      "status": 200,
+      "latency_seconds": 16.718469526153058,
+      "response": {
+        "id": "chatcmpl-c75b05d5-5b1f-4586-abba-f2316119b0f9",
+        "created": 1760904027,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 14
+    },
+    {
+      "request_index": 17,
+      "start_time": "2025-10-19T20:00:10.737920+00:00",
+      "status": 200,
+      "latency_seconds": 17.960351665969938,
+      "response": {
+        "id": "chatcmpl-ee77c09a-10bb-4122-b4e0-5ffabe21e1d1",
+        "created": 1760904028,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 15
+    },
+    {
+      "request_index": 20,
+      "start_time": "2025-10-19T20:00:10.748790+00:00",
+      "status": 200,
+      "latency_seconds": 19.223232456017286,
+      "response": {
+        "id": "chatcmpl-a78c3367-2322-4701-9b3e-d34876de5867",
+        "created": 1760904029,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 16
+    },
+    {
+      "request_index": 15,
+      "start_time": "2025-10-19T20:00:10.725931+00:00",
+      "status": 200,
+      "latency_seconds": 20.53671590005979,
+      "response": {
+        "id": "chatcmpl-55d21a73-d916-43e8-ba3b-706cc2170b65",
+        "created": 1760904031,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 17
+    },
+    {
+      "request_index": 19,
+      "start_time": "2025-10-19T20:00:10.745697+00:00",
+      "status": 200,
+      "latency_seconds": 21.80539141688496,
+      "response": {
+        "id": "chatcmpl-1633c310-fc56-4233-8089-452fc9066253",
+        "created": 1760904032,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 18
+    },
+    {
+      "request_index": 21,
+      "start_time": "2025-10-19T20:00:10.751886+00:00",
+      "status": 200,
+      "latency_seconds": 23.09618006274104,
+      "response": {
+        "id": "chatcmpl-f067d5e3-a21c-4b48-8a71-6e0ee6e24bba",
+        "created": 1760904033,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 19
+    },
+    {
+      "request_index": 28,
+      "start_time": "2025-10-19T20:00:10.770427+00:00",
+      "status": 200,
+      "latency_seconds": 24.361475703306496,
+      "response": {
+        "id": "chatcmpl-95db381b-e8a3-4889-8af1-9aeadf4c94b6",
+        "created": 1760904035,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 20
+    },
+    {
+      "request_index": 12,
+      "start_time": "2025-10-19T20:00:10.720704+00:00",
+      "status": 200,
+      "latency_seconds": 25.680108178872615,
+      "response": {
+        "id": "chatcmpl-7c18cd95-b5f2-441c-ab0f-14b1b2b09472",
+        "created": 1760904036,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 21
+    },
+    {
+      "request_index": 16,
+      "start_time": "2025-10-19T20:00:10.734508+00:00",
+      "status": 200,
+      "latency_seconds": 26.959054378326982,
+      "response": {
+        "id": "chatcmpl-3918af72-59a9-43e3-aea4-9a6e71031822",
+        "created": 1760904037,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 22
+    },
+    {
+      "request_index": 14,
+      "start_time": "2025-10-19T20:00:10.725259+00:00",
+      "status": 200,
+      "latency_seconds": 28.232654793653637,
+      "response": {
+        "id": "chatcmpl-b91c20e5-3ae2-49fa-8da8-ec539f65e713",
+        "created": 1760904038,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 23
+    },
+    {
+      "request_index": 30,
+      "start_time": "2025-10-19T20:00:10.781920+00:00",
+      "status": 200,
+      "latency_seconds": 29.481421079020947,
+      "response": {
+        "id": "chatcmpl-85318e43-d5cc-4096-89dd-2aebcf496a25",
+        "created": 1760904040,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 24
+    },
+    {
+      "request_index": 25,
+      "start_time": "2025-10-19T20:00:10.763825+00:00",
+      "status": 200,
+      "latency_seconds": 30.777059640269727,
+      "response": {
+        "id": "chatcmpl-303e9632-affc-4526-a1e3-7c1ce2a2c53a",
+        "created": 1760904041,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 25
+    },
+    {
+      "request_index": 22,
+      "start_time": "2025-10-19T20:00:10.756359+00:00",
+      "status": 200,
+      "latency_seconds": 32.04594687977806,
+      "response": {
+        "id": "chatcmpl-26a041f6-b603-4f40-bfb2-d159ca265c85",
+        "created": 1760904042,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 26
+    },
+    {
+      "request_index": 24,
+      "start_time": "2025-10-19T20:00:10.760151+00:00",
+      "status": 200,
+      "latency_seconds": 33.30702117132023,
+      "response": {
+        "id": "chatcmpl-a43a3288-fc3e-4c4e-b031-dc4fdb813842",
+        "created": 1760904044,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 27
+    },
+    {
+      "request_index": 23,
+      "start_time": "2025-10-19T20:00:10.756936+00:00",
+      "status": 200,
+      "latency_seconds": 34.57133112195879,
+      "response": {
+        "id": "chatcmpl-f3251ebb-5b25-45a2-b50d-188278f43487",
+        "created": 1760904045,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 28
+    },
+    {
+      "request_index": 26,
+      "start_time": "2025-10-19T20:00:10.764451+00:00",
+      "status": 200,
+      "latency_seconds": 35.839752522762865,
+      "response": {
+        "id": "chatcmpl-3b22a23f-51c5-4c36-b749-50a9c6c8a30b",
+        "created": 1760904046,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 29
+    },
+    {
+      "request_index": 29,
+      "start_time": "2025-10-19T20:00:10.774941+00:00",
+      "status": 200,
+      "latency_seconds": 37.098654847126454,
+      "response": {
+        "id": "chatcmpl-15644fd4-f3a1-441d-8b80-a51a7c6bbfc8",
+        "created": 1760904047,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 30
+    },
+    {
+      "request_index": 27,
+      "start_time": "2025-10-19T20:00:10.767060+00:00",
+      "status": 200,
+      "latency_seconds": 38.36859199684113,
+      "response": {
+        "id": "chatcmpl-a68feb7a-ab00-41a9-a610-d097f5920323",
+        "created": 1760904049,
+        "model": "ollama/phi4-instruct",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+              "role": "assistant"
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 81,
+          "prompt_tokens": 76,
+          "total_tokens": 157
+        }
+      },
+      "response_content": "{\n  \"city\": \"독도\",\n  \"days\": 3,\n  \"pois\": [\n    {\n      \"name\": \"독도 해양공원\",\n      \"category\": \"park\"\n    },\n    {\n      \"name\": \"독도 성지사\",\n      \"category\": \"shopping\"\n    }\n  ]\n}",
+      "phase": "concurrent",
+      "completion_order": 31
+    }
+  ],
+  "summary": {
+    "status": "success",
+    "total_requests": 31,
+    "failures": 0,
+    "average_latency_seconds": 19.317975162167944,
+    "max_latency_seconds": 38.36859199684113,
+    "min_latency_seconds": 1.4493420622311532
+  }
+}
